@@ -108,8 +108,8 @@ End-to-end ML on **103,904** passenger records: preprocessing, feature encoding,
 ## GitHub activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=bhavyasri-24&amp;show_icons=true&amp;theme=dark&amp;hide_border=true&amp;rank_icon=github" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhavyasri-24&amp;layout=compact&amp;theme=dark&amp;hide_border=true" alt="Top languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=bhavyasri-24&amp;show_icons=true&amp;theme=dark&amp;hide_border=true&amp;rank_icon=github" alt="GitHub stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=bhavyasri-24&amp;layout=compact&amp;theme=dark&amp;hide_border=true" alt="Top languages" />
 </p>
 
 <p align="center">
