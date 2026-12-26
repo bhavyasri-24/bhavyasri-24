@@ -1,136 +1,137 @@
-# Hey there! I'm Bhavya Kureti 👋
+<h1 align="center">Bhavya Kureti</h1>
 
-### Software Engineer | Backend Development | CSE @ IIIT Nagpur
+<p align="center">
+  <strong>Full Stack AI Intern</strong> · Backend &amp; distributed systems · CSE @ IIIT Nagpur (2027)
+</p>
 
-I'm a final-year Computer Science student at **IIIT Nagpur** with a strong interest in software engineering, backend development, and building products that solve real-world problems.
-
-I've worked on production backend systems, microservices, API integrations, and full-stack applications. I enjoy understanding how things work under the hood and turning ideas into working products.
-
-
-\
-
-
----
-
-## 👩‍💻 About Me
-
-- 🎓 Final-year Computer Science student at IIIT Nagpur.
-- 💼 Former Software Engineering Intern at **Bluno Finance**.
-- ⚙️ Experienced in Java, Spring Boot, Python, REST APIs and microservices.
-- 🚀 Built and deployed independent projects used to solve practical problems.
-- 🧠 Interested in Data Structures & Algorithms, System Design, Distributed Systems and AI/LLMs.
-- 🌱 Currently exploring backend architecture and Large Language Models.
+<p align="center">
+  <a href="https://www.linkedin.com/in/bhavyakureti">LinkedIn</a> ·
+  <a href="https://github.com/bhavyasri-24">GitHub</a> ·
+  <a href="https://leetcode.com/u/Bhavya_sri24/">LeetCode</a> ·
+  <a href="https://www.codechef.com/users/kbhavyasri24">CodeChef</a> ·
+  <a href="mailto:kuretibhavya@gmail.com">Email</a>
+</p>
 
 ---
 
-## 💼 Professional Experience
+## About
 
-### Software Engineering Intern | Bluno Finance
+I'm a final-year **B.Tech Computer Science** student at **Indian Institute of Information Technology, Nagpur** (GPA **9.36/10**). I like building reliable backend systems—REST APIs, microservices, auth, and data pipelines—and shipping products end to end.
 
-*Backend Engineering · Java · Spring Boot · Python*
+Recently I've been a **Full Stack AI Intern at Bluno Technology Ltd.**, working on trade-finance compliance (Federal Bank & Yes Bank integrations) in a **15+ microservices** Java/Spring Boot stack. Outside internships, I build full-stack apps with **MERN**, **FastAPI**, and **React**.
 
-Worked on financial document automation and trade finance workflows.
-
-- Contributed to backend development across a 15+ microservices architecture.
-- Developed and maintained REST APIs for banking, transaction processing, and document workflows.
-- Worked on transaction ingestion and reconciliation involving Shipping Bills, BOE, IRM, ORM and eFIRC.
-- Improved bulk-upload validation, reducing rejection rates from approximately 40% to 5%.
-- Resolved 70+ production issues and addressed 20+ security findings identified through VAPT.
-- Worked on onboarding, OTP verification, mutual TLS and AES-GCM-based secure communication.
+**Focus areas:** backend architecture, system design, security (VAPT remediation), DSA (500+ problems solved), and applied ML.
 
 ---
 
-## 🚀 Featured Projects
+## Experience
 
-### 1. GitAbhyas
+### Full Stack AI Intern · Bluno Technology Ltd.
+*Bengaluru · Jun 2026 – Dec 2026*
 
-**A platform for learning and practicing Bhagavad Gita verses.**
+Trade finance compliance platform serving enterprise banking clients.
 
-Built to make Bhagavad Gita learning and revision accessible through interactive practice.
+- Shipped **Federal Bank onboarding & OTP verification** across **4 microservices** (production): **mutual TLS**, **AES-GCM** (unique IV per request), OTP attempt limits, and server-timed cooldown.
+- Built **idempotent daily transaction ingestion** (Shipping Bill, BOE, IRM, ORM, eFIRC) with state-based upserts, Slack alerts, retries, and validation against a mock bank gateway.
+- Reduced **bulk-upload rejections from ~40% to ~5%** with **8+ pre-submit validation** checks before external government calls (~50+ exporters on YES Bank).
+- Resolved **70+ production defects** (bad state transitions, non-idempotent reprocessing); added tooling for safe retries and on-demand refresh.
+- Closed **20+ VAPT findings** (file upload validation, security headers, broken authorization) across services and portal.
+- **TradeIQ:** dashboard aggregation APIs (branch volume, closures by role, top clients) across **1,700 branches**.
+- **Code quality:** remediated **SonarQube** findings (including blocker-severity) across **11 backend repos** and repaired CI for bank-integrated services.
 
-- Practice questions covering all 18 chapters.
-- Randomized verse-based questions.
-- Uvachas and verse-number identification.
-- Practice for commonly confused verses.
-- Designed with a focus on making independent learning easier.
-
-**Tech Stack:** Python · FastAPI · React · [Database]
-
-[🔗 GitHub Repository](YOUR_GITABHYAS_REPO_URL) | [🌐 Live Demo](YOUR_GITABHYAS_LIVE_URL)
-
-### 2. AssistMe
-
-**A platform designed to help college girls ask questions and clear their doubts.**
-
-A project focused on creating a comfortable space where students can ask questions they might otherwise hesitate to discuss.
-
-- Built around accessibility and ease of use.
-- Focuses on making doubt-sharing easier for college students.
-
-**Tech Stack:** [Add your actual technologies]
-
-[🔗 GitHub Repository](YOUR_ASSISTME_REPO_URL) | [🌐 Live Demo](YOUR_ASSISTME_LIVE_URL)
-
-### 3. Backend Engineering Projects
-
-Some of my other engineering work includes:
-
-- **Notification Service:** Email, SMS and in-app notifications with reusable templates, SQS retries and dead-letter queues.
-- **Role-Based Access Control:** Role and feature-based access management using SQL and BitSet-based permission handling.
-- **Offer Engine:** Rule-based offer evaluation with AND/OR conditions and Redis locking.
-
-[Explore my repositories →](https://github.com/bhavyasri-24?tab=repositories)
+**Stack:** Java, Spring Boot, MySQL, REST, microservices, Docker, GitHub Actions, SonarQube
 
 ---
 
-## 🛠️ Tech Stack
+## Featured projects
 
-### Programming Languages
+### [Gitabhyas](https://github.com/bhavyasri-24/Gitabhyas) · Gita recitation practice
+Phone-first **Bhagavad Gita** practice: **Ask** (short hint) → recite → **Show** (Telugu book layout, up to 7 ślokas). Filters by chapter, pada, uvacha, numbering, and confusion groups.
 
+- Monorepo: **FastAPI** (layered backend, Alembic, PostgreSQL, Redis OTP/sessions) + **React 19 / Vite / TypeScript**
+- Auth: phone OTP, JWT sessions, single-device login, entitlements via `GET /api/me`
+- Billing integration (Cashfree checkout + webhook reconciliation) in progress
 
-
-### Backend Development
-
-
-
-### Frontend Development
-
-
-
-### Databases
-
-
-
-### Tools & Platforms
-
-
+**Links:** [Repository](https://github.com/bhavyasri-24/Gitabhyas) · [Live demo](https://gitabhyas-1.onrender.com)
 
 ---
 
-## 📊 GitHub Statistics
+### [AssistMe](https://github.com/bhavyasri-24/AssistMe) · Social + real-time doubt platform
+MERN platform for posts, doubts, and **live discussion rooms**—built for comfortable, accessible peer support on campus.
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=bhavyasri-24&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=bhavyasri-24\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=bhavyasri-24&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=bhavyasri-24\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" /> \</p>
+- **20+ REST APIs** across auth, posts, comments, likes, and doubts
+- **JWT** access + refresh tokens, secure cookies, **RBAC** (Admin/User), multi-device session tracking
+- **Socket.IO** rooms with join/leave and sub-second broadcast; MongoDB indexing to prevent duplicate likes
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=bhavyasri-24&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=bhavyasri-24\&theme=tokyonight\&hide_border=true)" width="70%" /> \</p>
-
----
-
-## 🏆 GitHub Achievements
-
-\<p align="center">   \<img src="[https://github-profile-trophy.vercel.app/?username=bhavyasri-24&theme=tokyonight&no-frame=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=bhavyasri-24\&theme=tokyonight\&no-frame=true\&row=1\&column=6)" width="100%" /> \</p>
+**Links:** [Repository](https://github.com/bhavyasri-24/AssistMe) · [Live demo](https://assist-me-jade.vercel.app)
 
 ---
 
-## 📈 Contribution Activity
+### [Airline customer satisfaction prediction](https://github.com/bhavyasri-24/Customer-Satisfaction-Prediction-for-an-Airline-Company)
+End-to-end ML on **103,904** passenger records: preprocessing, feature encoding, and benchmarking KNN, Naive Bayes, logistic regression, SVM, decision tree, and random forest.
 
-\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=bhavyasri-24&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=bhavyasri-24\&theme=tokyo-night\&hide_border=true)" width="100%" /> \</p>
+- **Random Forest: 96.27%** mean CV accuracy (80/20 holdout)
+
+**Stack:** Python, Pandas, Scikit-learn, Matplotlib, Seaborn
 
 ---
 
-## 🤝 Let's Connect
+### More on GitHub
+[Posture & attention monitoring](https://github.com/bhavyasri-24/Posture_attention_monitor) (OpenCV, MediaPipe, YOLOv8) · [Cultivation analysis (EDA)](https://github.com/bhavyasri-24/Cultivation-Analysis) · [Railway reservation (C++)](https://github.com/bhavyasri-24/Railway-Ticket-Reservation-System) · [**All repositories**](https://github.com/bhavyasri-24?tab=repositories)
 
-I'm always interested in connecting with developers, discussing interesting engineering problems, collaborating on projects, and exploring software engineering opportunities.
+---
 
-\<p align="center">   \<a href="YOUR_LINKEDIN_URL">     \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://github.com/bhavyasri-24](https://github.com/bhavyasri-24)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="mailto\:YOUR_EMAIL">     \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+## Tech stack
 
-\<p align="center">   \<i>Building, learning, and improving one project at a time.\</i> \</p>
+| Area | Technologies |
+|------|----------------|
+| **Languages** | Java, Python, JavaScript (ES6+), SQL, C/C++ |
+| **Backend** | Spring Boot, Node.js, Express, FastAPI, REST, WebSockets (Socket.IO), microservices |
+| **Frontend** | React, Vite, TypeScript, Tailwind CSS |
+| **Databases** | MySQL, MongoDB, PostgreSQL, Redis |
+| **Security** | JWT, RBAC, session management, VAPT remediation, input validation |
+| **ML / CV** | Scikit-learn, Pandas, OpenCV, MediaPipe, YOLOv8 |
+| **Tools** | Git, GitHub Actions, Docker, SonarQube, Postman, IntelliJ IDEA, VS Code |
+
+---
+
+## Highlights
+
+- **2★ CodeChef** (peak rating **1522**) · **500+** DSA problems (LeetCode, CodeChef, and others)
+- **Machine Learning Specialization** — Stanford / Coursera
+- **Google Cloud Computing Foundations** — Cloud Computing Fundamentals
+- **Discipline Coordinator, CRA** — IIIT Nagpur (2024–25): 22-member council, 100+ students
+- **Hospitality Co-Lead, E-Summit 2025**
+
+---
+
+## GitHub activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=bhavyasri-24&show_icons=true&theme=default&hide_border=true&rank_icon=github" height="165" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhavyasri-24&layout=compact&theme=default&hide_border=true" height="165" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=bhavyasri-24&theme=minimal&hide_border=true" width="100%" alt="Contribution graph" />
+</p>
+
+---
+
+## Connect
+
+I'm open to conversations about backend engineering, internships, and collaborative projects.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/bhavyakureti">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/bhavyasri-24">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="mailto:kuretibhavya@gmail.com">
+    <img src="https://img.shields.io/badge-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
+
+<p align="center"><i>Building reliable systems, one service at a time.</i></p>
