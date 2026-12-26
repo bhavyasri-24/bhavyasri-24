@@ -1,7 +1,7 @@
 <h1 align="center">Bhavya Kureti</h1>
 
 <p align="center">
-  <strong>Full Stack AI Intern</strong> · Backend &amp; distributed systems · CSE @ IIIT Nagpur (2027)
+  <strong>Full Stack AI Intern</strong> · Backend Engineering · CSE @ IIIT Nagpur (2027)
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 
 ## About
 
-I'm a final-year **B.Tech Computer Science** student at **Indian Institute of Information Technology, Nagpur** (GPA **9.36/10**). I like building reliable backend systems—REST APIs, microservices, auth, and data pipelines—and shipping products end to end.
+I'm a final-year **B.Tech Computer Science** student at **Indian Institute of Information Technology, Nagpur**. I like building reliable backend systems—REST APIs, microservices, auth, and data pipelines—and shipping products end to end.
 
 Recently I've been a **Full Stack AI Intern at Bluno Technology Ltd.**, working on trade-finance compliance (Federal Bank & Yes Bank integrations) in a **15+ microservices** Java/Spring Boot stack. Outside internships, I build full-stack apps with **MERN**, **FastAPI**, and **React**.
 
